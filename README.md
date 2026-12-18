@@ -13,6 +13,10 @@ One-page link site for [thomasholland.link](https://thomasholland.link). Plain H
 
 Links live in two lists in `index.html`: Social, and Websites (`<ul class="links sites">`). The layout is one column on phones and two columns from 700px. The Mastodon link carries `rel="me"` for profile verification, so keep it.
 
+## Setup script
+
+`setup.sh` (served at `thomasholland.link/setup.sh`) sets up one of my machines from my private dotfiles repo: `curl -fsSLO https://thomasholland.link/setup.sh`, read it, then `bash setup.sh th-mbp` (or `th-macmini`, `th-desktop`). It holds no secrets; cloning the dotfiles needs a GitHub sign-in. The dotfiles README describes what it installs.
+
 ## Hosting
 
 Cloudflare Pages, deployed from `main` with no build command and `/` as the output directory. Custom domain: `thomasholland.link`.
